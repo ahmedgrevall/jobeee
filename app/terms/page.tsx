@@ -1,0 +1,15 @@
+import type{Metadata}from"next";import Link from"next/link";import{InfoPage}from"@/components/info-page";import{showJobs}from"@/lib/utils";
+export const metadata:Metadata={title:"Terms and disclaimer",description:"Terms of use for My Jobs Point, including our information disclaimer and calculator limitations.",alternates:{canonical:"/terms"}};
+export default function Page(){return <InfoPage label="Legal" title="Terms and disclaimer." intro="Please check important information with an official source before acting on it.">
+<p><strong>Last updated: 27 November 2026.</strong></p>
+<h2>About these terms</h2><p>These terms apply to your use of myjobspoint.com, run by M.A Grewall in Greater Manchester, United Kingdom. By using the site, you agree to them. Questions: <a className="text-link" href="mailto:hello@myjobspoint.com">hello@myjobspoint.com</a>.</p>
+<h2>General information only</h2><p>My Jobs Point publishes general information about careers, job searching and employment in the UK. It is not legal, immigration, tax, financial or recruitment advice, and it does not take account of your personal circumstances. Laws and rates change, so check the official sources linked in each guide, or speak to Acas, Citizens Advice or a qualified adviser, before making important decisions.</p>
+<h2>Calculators</h2><p>Our calculators give estimates based on the rules and rates shown on each tool. They do not cover every situation, such as Scottish income tax, student loans or contractual entitlements. Check your payslip, contract or GOV.UK for exact figures.</p>
+<h2>Accuracy and corrections</h2><p>We work hard to keep guides accurate and up to date, but we cannot guarantee that every page reflects the latest position. If you spot an error, please <Link className="text-link" href="/contact">tell us</Link>.</p>
+{showJobs&&<><h2>Vacancies</h2><p>Some vacancies are supplied by third parties and shown as supplied. Employers may change or withdraw roles without notice. Confirm the identity, salary, location, eligibility and closing date with the employer. We are not a party to any application.</p></>}
+<h2>Staying safe</h2><p>Never pay for an interview, job offer, training place or Certificate of Sponsorship. See our guide to <Link className="text-link" href="/blog/spot-a-fake-job-advert">spotting a fake job advert</Link>.</p>
+<h2>Our content</h2><p>The guides, tools and design on this site are our own work. You may share links and short extracts with credit, but you may not republish whole guides without permission.</p>
+<h2>External websites and advertising</h2><p>We link to other websites and, once approved, may show advertising from third parties. We are not responsible for the content, availability or privacy practices of other websites or advertisers.</p>
+<h2>Liability</h2><p>To the extent permitted by law, we are not liable for any loss arising from reliance on information on this site. Nothing in these terms limits liability that cannot be limited under the law of England and Wales.</p>
+<h2>Governing law</h2><p>These terms are governed by the law of England and Wales.</p>
+</InfoPage>}

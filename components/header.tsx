@@ -1,0 +1,4 @@
+"use client";
+import Link from"next/link";import{useState}from"react";import{showJobs}from"@/lib/utils";import{LogoMark,LogoText}from"@/components/logo";
+const links=[["Articles","/blog"],...(showJobs?[["Jobs","/jobs"]]:[]),["Career advice","/category/career-advice"],["Workplace rights","/category/workplace-rights"],["Free tools","/tools"]];
+export function Header(){const[open,setOpen]=useState(false);return <header className="header"><div className="wrap header-row"><Link href="/" className="logo" onClick={()=>setOpen(false)}><LogoMark/><LogoText/></Link><nav className={`nav ${open?"open":""}`}>{links.map(([a,b])=><Link key={b} href={b} onClick={()=>setOpen(false)}>{a}</Link>)}<Link className="nav-cta" href={showJobs?"/jobs":"/blog"}>{showJobs?"Find a job":"Read guides"} <span>→</span></Link></nav><button className="menu" aria-label="Toggle navigation" aria-expanded={open} onClick={()=>setOpen(!open)}>{open?"Close":"Menu"}</button></div></header>}

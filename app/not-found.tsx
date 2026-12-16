@@ -1,0 +1,1 @@
+import Link from"next/link";export default function NotFound(){return <section className="page-head"><div className="wrap"><span className="eyebrow">404</span><h1>That page moved on.</h1><p>The article or job may have expired.</p><Link className="pill dark" href="/">Back home ↗</Link></div></section>}

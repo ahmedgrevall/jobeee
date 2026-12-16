@@ -1,0 +1,9 @@
+import type{Metadata}from"next";import Link from"next/link";import{InfoPage}from"@/components/info-page";import{defaultAuthor}from"@/lib/authors";
+export const metadata:Metadata={title:"Contact",description:"Contact My Jobs Point for corrections, questions and suggestions for new UK career guides.",alternates:{canonical:"/contact"}};
+export default function Page(){return <InfoPage label="Contact" title="Let’s talk." intro="Questions, corrections and suggestions for new guides are welcome.">
+<h2>Email</h2><p><a className="text-link" href="mailto:hello@myjobspoint.com">hello@myjobspoint.com ↗</a></p><p>Messages are read by our editor, <Link className="text-link" href={`/author/${defaultAuthor.slug}`}>{defaultAuthor.name}</Link>. We are based in Greater Manchester, UK.</p>
+<h2>Corrections</h2><p>If you spot an error or an out-of-date rule in one of our guides, tell us which article and what needs changing, ideally with a link to the official source. We review every correction request and update the guide, and its “Updated” date, when a change is needed.</p>
+<h2>Suggest a guide</h2><p>Tell us what you are stuck on in your job search or at work. Many of our guides started as a reader’s question.</p>
+<h2>What we cannot help with</h2><p>We cannot give personal legal, immigration or financial advice, review individual CVs, or contact employers on your behalf. For help with a problem at work, contact <a className="text-link" href="https://www.acas.org.uk/contact" rel="noopener noreferrer" target="_blank">Acas</a> or <a className="text-link" href="https://www.citizensadvice.org.uk/" rel="noopener noreferrer" target="_blank">Citizens Advice</a>. Please do not send identity documents or sensitive personal details by email.</p>
+<h2>Response time</h2><p>We aim to reply within two working days.</p>
+</InfoPage>}

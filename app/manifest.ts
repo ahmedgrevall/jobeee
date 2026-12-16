@@ -1,0 +1,1 @@
+import type{MetadataRoute}from"next";export default function manifest():MetadataRoute.Manifest{return{name:"My Jobs Point",short_name:"MyJobsPoint",description:"Work, careers and what comes next.",start_url:"/",display:"standalone",background_color:"#faf8f4",theme_color:"#0d5c4b"}}

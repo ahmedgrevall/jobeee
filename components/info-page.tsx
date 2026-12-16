@@ -1,0 +1,1 @@
+export function InfoPage({label,title,intro,children}:{label:string;title:string;intro:string;children:React.ReactNode}){return <><section className="page-head"><div className="wrap"><span className="eyebrow">{label}</span><h1>{title}</h1><p>{intro}</p></div></section><section className="section"><article className="wrap legal-copy">{children}</article></section></>}
