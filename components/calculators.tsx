@@ -1,6 +1,6 @@
 "use client";
 import{useMemo,useState}from"react";
-import{redundancy as R,holiday as H,gbp,taxYear}from"@/lib/rates";import{calcTakeHome}from"@/lib/pay";
+import{redundancy as R,holiday as H,gbp,taxYear}from"@/lib/rates";import{calcTakeHome,type PensionBasis,type PensionMethod}from"@/lib/pay";
 
 const num=(v:string)=>{const n=parseFloat(v.replace(/[£,\s]/g,""));return Number.isFinite(n)&&n>=0?n:0};
 
@@ -11,13 +11,14 @@ const Row=({k,v,strong}:{k:string;v:string;strong?:boolean})=><tr className={str
 
 export function TakeHomeCalculator(){
   const[salary,setSalary]=useState("30000");const[pension,setPension]=useState("5");
-  const r=useMemo(()=>calcTakeHome(num(salary),Math.min(100,num(pension))),[salary,pension]);
+  const[basis,setBasis]=useState<PensionBasis>("full");const[method,setMethod]=useState<PensionMethod>("net-pay");
+  const r=useMemo(()=>calcTakeHome(num(salary),Math.min(100,num(pension)),basis,method),[salary,pension,basis,method]);
   return <div className="calc">
-    <div className="calc-inputs"><Field label="Annual salary before tax" value={salary} onChange={setSalary} suffix="£ / year"/><Field label="Your pension contribution" value={pension} onChange={setPension} suffix="%" hint="Workplace auto-enrolment minimum is usually 5% from you, on qualifying earnings."/></div>
+    <div className="calc-inputs"><Field label="Annual salary before tax" value={salary} onChange={setSalary} suffix="£ / year"/><Field label="Your pension contribution" value={pension} onChange={setPension} suffix="%" hint="Enter your own contribution rate. Minimum auto-enrolment is often 5% of qualifying earnings, including tax relief."/><label className="calc-field"><span>Pension basis</span><select value={basis} onChange={e=>setBasis(e.target.value as PensionBasis)}><option value="full">Full annual salary</option><option value="qualifying">Qualifying earnings (£6,240–£50,270)</option></select></label><label className="calc-field"><span>Pension method</span><select value={method} onChange={e=>setMethod(e.target.value as PensionMethod)}><option value="net-pay">Net pay arrangement (before tax)</option><option value="salary-sacrifice">Salary sacrifice (before tax and NI)</option></select></label></div>
     <table className="calc-table"><thead><tr><th></th><th>Per year</th><th>Per month</th><th>Per week</th></tr></thead><tbody>
       {([["Gross pay",r.gross],["Income tax",-r.tax],["National Insurance",-r.ni],["Pension",-r.pension],["Take-home pay",r.net]] as [string,number][]).map(([k,v],i)=><tr key={k} className={i===4?"total":""}><th scope="row">{k}</th><td>{gbp(v)}</td><td>{gbp(v/12)}</td><td>{gbp(v/52)}</td></tr>)}
     </tbody></table>
-    <p className="calc-note">Estimate for {taxYear}, tax code 1257L, England, Wales or Northern Ireland, National Insurance category A. Pension is treated as taken before tax. Student loans, Scottish tax bands, benefits in kind and other deductions are not included, so check your payslip.</p>
+    <p className="calc-note">Estimate for {taxYear}, tax code 1257L, England, Wales or Northern Ireland, National Insurance category A. Uses annual tax and NI thresholds; monthly and weekly amounts are annual averages and may differ from payroll rounding and pay-period NI. Relief-at-source pensions, student loans, Scottish tax bands, benefits in kind and other deductions are not modelled. Salary sacrifice must comply with minimum wage rules.</p>
   </div>;
 }
 

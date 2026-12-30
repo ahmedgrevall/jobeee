@@ -2,7 +2,7 @@ import type{Metadata}from"next";import Link from"next/link";import{InfoPage}from
 export const metadata:Metadata={title:"Privacy policy",description:"How My Jobs Point handles personal information, cookies, analytics and advertising, and your rights under UK GDPR.",alternates:{canonical:"/privacy"}};
 const A=({href,children}:{href:string;children:React.ReactNode})=><a className="text-link" href={href} target="_blank" rel="noopener noreferrer">{children}</a>;
 export default function Page(){return <InfoPage label="Legal" title="Privacy policy." intro="How My Jobs Point handles information about visitors and people who contact us.">
-<p><strong>Last updated: 27 November 2026.</strong></p>
+<p><strong>Last updated: 30 December 2026.</strong></p>
 
 <h2>Who we are</h2>
 <p>My Jobs Point (myjobspoint.com) is a UK careers information website run by <Link className="text-link" href={`/author/${defaultAuthor.slug}`}>{defaultAuthor.name}</Link>, based in Greater Manchester, United Kingdom. They are the data controller for personal information collected through this website. Contact: <a className="text-link" href="mailto:privacy@myjobspoint.com">privacy@myjobspoint.com</a>.</p>
@@ -29,7 +29,7 @@ export default function Page(){return <InfoPage label="Legal" title="Privacy pol
 
 <h2>Advertising</h2>
 <p>We have applied to show advertising through Google AdSense to fund the site. When ads are shown, Google and its partners, as third-party vendors, use cookies and similar technologies to serve ads based on your visits to this and other websites, to measure ad performance and to prevent fraud.</p>
-<p>For visitors in the UK, EEA and Switzerland, non-essential advertising cookies are only used after you give consent through a Google-certified consent message. You can accept, reject or change your choice at any time using the privacy settings link shown by that message. You can also manage personalised advertising at <A href="https://adssettings.google.com">Google Ads Settings</A>, and read how Google uses data at <A href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</A>. See our <Link className="text-link" href="/cookies">cookie policy</Link>.</p>
+<p>Advertising is disabled during review. Before enabling it for UK, EEA and Swiss visitors, we will configure a Google-certified consent system for non-essential advertising cookies. You can accept, reject or change your choice at any time using the privacy settings link shown by that message. You can also manage personalised advertising at <A href="https://adssettings.google.com">Google Ads Settings</A>, and read how Google uses data at <A href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</A>. See our <Link className="text-link" href="/cookies">cookie policy</Link>.</p>
 
 {showJobs&&<><h2>Job listings and applications</h2><p>Some vacancies are supplied by third parties such as Adzuna and Jobicy. Clicking Apply takes you to the employer or job board, whose own privacy policy applies. If you apply through an internal form on this site, your contact details and CV are sent to us by email to pass on or handle your application. These are deleted within 90 days of the vacancy closing, or sooner on request.</p></>}
 

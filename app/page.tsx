@@ -1,6 +1,5 @@
 import Link from"next/link";
 import{JobCard}from"@/components/cards";
-import{AdSlot}from"@/components/ad-slot";
 import{HeroPayslip}from"@/components/hero-payslip";
 import{getJobs,getPosts}from"@/lib/data";
 import{newPosts}from"@/lib/posts-new";
@@ -81,11 +80,11 @@ export default async function Home(){
     <section className="h-tools"><div className="wrap">
       <div className="h-head"><h2>Work out the numbers</h2><p>Free calculators using this year’s official rates. Nothing you type is stored.</p></div>
       <div className="h-stubs">
-        <Link href="/tools/take-home-pay" className="h-stub"><span className="h-stub-name">Take-home pay</span><span className="h-stub-fig">{gbp(takeHome)}</span><span className="h-stub-eg">a month from a £30,000 salary with a 5% pension</span><span className="h-stub-go">Try your salary</span></Link>
+        <Link href="/tools/take-home-pay" className="h-stub"><span className="h-stub-name">Take-home pay</span><span className="h-stub-fig">{gbp(takeHome)}</span><span className="h-stub-eg">monthly average from £30,000, 5% net-pay pension on full salary</span><span className="h-stub-go">Try your salary</span></Link>
         <Link href="/tools/redundancy-pay" className="h-stub"><span className="h-stub-name">Redundancy pay</span><span className="h-stub-fig">{gbp(redundancyExample(45,10,600),0)}</span><span className="h-stub-eg">statutory minimum at 45, with 10 years’ service on £600 a week</span><span className="h-stub-go">Check yours</span></Link>
         <Link href="/tools/holiday-entitlement" className="h-stub"><span className="h-stub-name">Holiday entitlement</span><span className="h-stub-fig">16.8 days</span><span className="h-stub-eg">a year for someone working three days a week</span><span className="h-stub-go">Work out yours</span></Link>
       </div>
-      <p className="h-tools-more">Need the figures themselves? See all <Link href="/uk-employment-rates">UK employment rates for 2026/27</Link>.</p>
+      <p className="h-tools-more">Work shifts? <Link href="/tools/shift-pay">Check your hours and gross pay</Link>. Need the figures themselves? See all <Link href="/uk-employment-rates">UK employment rates for 2026/27</Link>.</p>
     </div></section>
 
     <section className="h-scam"><div className="wrap h-scam-grid">
@@ -107,7 +106,7 @@ export default async function Home(){
       </div>
     </div></section>
 
-    <AdSlot/>
+
 
     {jobs.length>0&&<section className="section tint"><div className="wrap">
       <div className="section-title"><div><h2>Latest jobs</h2></div><Link href="/jobs">All jobs</Link></div>

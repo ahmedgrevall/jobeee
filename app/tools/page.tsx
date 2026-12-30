@@ -4,6 +4,7 @@ const tools=[
   {href:"/tools/take-home-pay",title:"Take-home pay calculator",text:"Salary after income tax, National Insurance and pension for 2026/27."},
   {href:"/tools/redundancy-pay",title:"Redundancy pay calculator",text:"Your statutory minimum, using the April 2026 weekly cap."},
   {href:"/tools/holiday-entitlement",title:"Holiday entitlement calculator",text:"Paid leave for full-time, part-time and part-year work."},
+  {href:"/tools/shift-pay",title:"Shift pay checker",text:"Compare rota hours, breaks and overtime with your gross payslip."},
   {href:"/uk-employment-rates",title:"UK employment rates 2026/27",text:"Minimum wage, sick pay, redundancy limits and tax thresholds on one page."}
 ];
 export default function Page(){return <InfoPage label="Free tools" title="Calculators for working life." intro="Quick, free tools for the numbers that matter at work. No sign-up and no data stored: everything is calculated in your browser.">

@@ -614,3 +614,5 @@ h1,h2,h3,.logo{font-family:var(--font-head);font-weight:600;line-height:1.1;lett
   .h-routes,.h-mythsec,.h-scam,.h-jargon{padding:68px 0}
 }
 @media (prefers-reduced-motion:reduce){.h-myth-face,.h-scam-meter span{transition:none}}
+
+.calc-field select{width:100%;padding:12px;border:1px solid currentColor;border-radius:6px;background:transparent;color:inherit;font:inherit;min-height:46px}.calc-field select option{color:#151515;background:#fff}

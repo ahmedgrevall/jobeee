@@ -41,7 +41,7 @@ export function HeroPayslip({period}:{period:string}){
         <Line label="National Insurance" value={m(r.ni)} minus/>
       </div>
       <div className="ps-net"><span>Net pay this month</span><strong>{money(net)}</strong></div>
-      <figcaption>Estimate for England, Wales and Northern Ireland. Pension taken before tax. <Link href="/tools/take-home-pay">Open the full calculator</Link></figcaption>
+      <figcaption>Estimate for England, Wales and Northern Ireland. Annual-average estimate; pension on full salary before income tax, not NI. <Link href="/tools/take-home-pay">Open the full calculator</Link></figcaption>
     </figure>
   </div>;
 }
