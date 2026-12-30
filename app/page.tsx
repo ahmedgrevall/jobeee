@@ -1,3 +1,4 @@
+import type {Metadata} from "next";
 import Link from"next/link";
 import{JobCard}from"@/components/cards";
 import{HeroPayslip}from"@/components/hero-payslip";
@@ -11,6 +12,7 @@ import{redundancy,gbp}from"@/lib/rates";
 import{defaultAuthor}from"@/lib/authors";
 
 export const revalidate=3600;
+export const metadata:Metadata={alternates:{canonical:"/"}};
 
 // UK tax months run from the 6th. Used for the payslip header.
 function payPeriod(d=new Date()){

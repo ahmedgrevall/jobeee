@@ -3,7 +3,7 @@ title: References and background checks: what UK employers can ask
 excerpt: How references work, the different levels of DBS check, spent convictions, and the warning signs that a "background check" is really a scam.
 category: Job Search
 published_at: 2026-10-09
-updated_at: 2026-11-27
+updated_at: 2026-12-30
 ---
 You have had the interview, the employer likes you, and the offer arrives with a line such as "subject to satisfactory references and pre-employment checks". For most people this stage passes without a problem. But it can feel uncertain, especially if you left a job on bad terms, have a gap in your history or have a criminal record. Knowing what is normal, and what employers can and cannot ask, helps you prepare and spot anything that is not right.
 
@@ -103,7 +103,7 @@ References can come back within days or take a couple of weeks if a referee is s
 - [GOV.UK: Check a job applicant's right to work](https://www.gov.uk/check-job-applicant-right-to-work)
 - [GOV.UK: Rehabilitation of Offenders Act 1974 guidance](https://www.gov.uk/government/publications/new-guidance-on-the-rehabilitation-of-offenders-act-1974)
 - [Acas: Free employment advice](https://www.acas.org.uk/)
-- [ICO: Your right of access](https://ico.org.uk/for-the-public/your-right-of-access/)
+- [ICO: Your right of access](https://ico.org.uk/for-the-public/getting-copies-of-your-information-subject-access-request/)
 - [Unlock: Disclosure advice](https://unlock.org.uk/)
 
 General information only, not legal advice. Rules differ in Scotland and Northern Ireland.

@@ -3,7 +3,7 @@ title: Holiday entitlement in the UK: how much you get and how it is paid
 excerpt: The 5.6-week rule, part-time and irregular hours, bank holidays, carrying over leave, holiday pay that includes overtime, and what happens when you leave.
 category: Workplace Rights
 published_at: 2026-10-02
-updated_at: 2026-11-27
+updated_at: 2026-12-30
 ---
 Paid holiday is one of the most basic rights at work, but it is also one of the most misunderstood. People are often unsure whether bank holidays count, how part-time leave is worked out, whether overtime should be included in holiday pay, or what happens to unused days when they leave. This guide sets out the rules for Great Britain.
 
@@ -118,7 +118,7 @@ If you start a job part-way through the holiday year, you build up a proportion 
 
 - [GOV.UK: Holiday entitlement](https://www.gov.uk/holiday-entitlement-rights)
 - [GOV.UK: Calculate holiday entitlement](https://www.gov.uk/calculate-your-holiday-entitlement)
-- [GOV.UK: Holiday pay and entitlement reforms from 1 January 2024](https://www.gov.uk/government/publications/holiday-pay-and-entitlement-reforms-from-1-january-2024)
+- [GOV.UK: Holiday pay and entitlement reforms from 1 January 2024](https://www.gov.uk/government/publications/simplifying-holiday-entitlement-and-holiday-pay-calculations/holiday-pay-and-entitlement-reforms-from-1-january-2024)
 - [Acas: Advice on holiday and leave](https://www.acas.org.uk/)
 
 General information only. Northern Ireland has its own rules, including its own bank holidays.

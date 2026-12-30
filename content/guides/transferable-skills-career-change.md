@@ -3,6 +3,7 @@ title: Transferable skills: how to prove you can do a job you have never done
 excerpt: A step-by-step method for spotting the skills you already have, matching them to a new career, and showing them convincingly on your CV and in interviews.
 category: Career Change
 published_at: 2026-12-17
+updated_at: 2026-12-30
 ---
 When you want to change career, the hardest part is often convincing an employer to take a chance on you. Your CV is full of experience in a different field, and job adverts ask for "experience in a similar role". But most jobs rely on a core of skills that are used across many industries. A retail supervisor, a care worker and a hospitality manager all use skills that matter in office administration, customer success, operations or training.
 
@@ -113,6 +114,6 @@ Some career changes mean starting at a lower level or salary for a while. Others
 
 - [National Careers Service: Explore careers](https://nationalcareers.service.gov.uk/explore-careers)
 - [National Careers Service: Skills assessment](https://nationalcareers.service.gov.uk/skills-assessment)
-- [GOV.UK: Find a course](https://www.gov.uk/find-a-course)
+- [GOV.UK: Find a course](https://nationalcareers.service.gov.uk/find-a-course)
 
 General guidance based on common UK recruitment practice.

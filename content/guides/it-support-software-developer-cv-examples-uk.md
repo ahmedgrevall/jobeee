@@ -3,6 +3,7 @@ title: IT support and junior developer CV examples (UK), with notes from the hir
 excerpt: Two annotated example CVs for entry-level IT roles, plus what someone shortlisting technical CVs actually looks for and the mistakes that get CVs rejected.
 category: CV & Applications
 published_at: 2026-12-24
+updated_at: 2026-12-30
 ---
 Technical CVs fail for different reasons than other CVs. When you are shortlisting for IT support or junior developer roles, you often get dozens of applications listing the same technologies: Windows, Office 365, Python, JavaScript, React. A list of tools tells you very little. What separates the CVs that get an interview is **evidence**: what the person actually did with those tools, for whom, and what changed as a result.
 
@@ -21,10 +22,10 @@ From the hiring side, these are the questions running through the reader's head 
 ## Example 1: IT support (1st/2nd line), career changer from retail
 
 > **Jordan Ellis**
-> Manchester · 07700 900123 · jordan.ellis@email.com · linkedin.com/in/jordanellis-example
+> Manchester · 07700 900123 · jordan.ellis@example.com · linkedin.com/in/jordanellis-example
 >
 > **Profile**
-> IT support technician moving from six years in retail management, where I was the go-to person for tills, handheld scanners and store systems. CompTIA A+ certified and studying for Microsoft 365 Fundamentals (MS-900). Looking for a 1st or 2nd line support role where customer service matters as much as technical fixes.
+> IT support technician moving from six years in retail management, where I was the go-to person for tills, handheld scanners and store systems. CompTIA A+ certified and studying for Azure Fundamentals (AZ-900). Looking for a 1st or 2nd line support role where customer service matters as much as technical fixes.
 >
 > **Technical skills**
 > Windows 10/11 setup and troubleshooting · Microsoft 365 user and licence admin · Active Directory password resets and group membership · basic networking (DHCP, DNS, Wi-Fi diagnostics) · printers and peripherals · ticketing (Freshservice) · imaging laptops
@@ -41,7 +42,7 @@ From the hiring side, these are the questions running through the reader's head 
 > - Managed rotas and stock systems in Excel.
 >
 > **Certifications**
-> CompTIA A+ (2025) · Microsoft 365 Fundamentals MS-900 (in progress)
+> CompTIA A+ (2025) · Azure Fundamentals AZ-900 (in progress)
 
 ### Why this works
 
@@ -54,7 +55,7 @@ From the hiring side, these are the questions running through the reader's head 
 ## Example 2: Junior software developer, recent graduate
 
 > **Sana Malik**
-> Bolton · 07700 900456 · sana.malik@email.com · github.com/sanamalik-example · sanamalik.dev
+> Bolton · 07700 900456 · sana.malik@example.com · github.com/sanamalik-example · portfolio.example
 >
 > **Profile**
 > Computer Science graduate (2:1) who enjoys building practical web applications. Built and deployed three full-stack projects using TypeScript, React and PostgreSQL, including a booking system used by a local tutoring business. Looking for a junior developer role in a team that values code review and testing.
@@ -103,7 +104,7 @@ Read the job advert and note the three or four most important requirements. Make
 
 ## Getting your first IT role without experience
 
-- Get one recognised entry-level certification, such as CompTIA A+ for support, or a fundamentals certificate for Microsoft 365, Azure or AWS.
+- Get one recognised entry-level certification, such as CompTIA A+ for support, or a current fundamentals certificate for Azure or AWS.
 - Build something real: a home lab, a website for a local group or a small app that solves a problem.
 - Volunteer IT help to a charity, school or community centre.
 - Consider an IT [apprenticeship](/blog/adult-apprenticeships-uk). They are available at all ages and many lead to permanent roles.
@@ -114,6 +115,7 @@ Read the job advert and note the three or four most important requirements. Make
 - [National Careers Service: IT support technician job profile](https://nationalcareers.service.gov.uk/job-profiles/it-support-technician)
 - [National Careers Service: Software developer job profile](https://nationalcareers.service.gov.uk/job-profiles/software-developer)
 - [National Careers Service: CV sections](https://nationalcareers.service.gov.uk/careers-advice/cv-sections)
+- [Microsoft Learn: Azure Fundamentals](https://learn.microsoft.com/en-us/credentials/certifications/azure-fundamentals)
 - [GOV.UK: Find an apprenticeship](https://www.gov.uk/apply-apprenticeship)
 
 The example CVs in this guide are fictional. Phone numbers use Ofcom's reserved range for drama and examples.
